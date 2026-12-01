@@ -295,6 +295,11 @@ nothing; to force a release anyway: *Actions → promote → Run workflow → fo
 The release branch is therefore always an exact copy of `main`: `release.yml` refuses to publish if
 `git rev-parse HEAD` differs from `origin/main`.
 
+The documentation site (<https://blastbeng.github.io/triade-ai/>) is built from `docs/` + `mkdocs.yml`
+by the `pages` workflow on every push to `main` that touches them, and deployed to **GitHub Pages**
+(Actions as source). Locally: `pip install -r requirements-docs.txt && mkdocs serve`, or
+`mkdocs build --strict` to reproduce exactly what CI runs.
+
 ### Activating the workflows
 
 1. The files live in `.github/workflows/` (`ci.yml`, `promote.yml`, `release.yml`). Pushing them
