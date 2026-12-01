@@ -2,6 +2,17 @@
 
 **One model, up to three personalities, a real debate — or a plain assistant chat.**
 
+[![Documentation](https://img.shields.io/badge/documentation-blastbeng.github.io%2Ftriade--ai-2ea44f)](https://blastbeng.github.io/triade-ai/)
+[![GitHub release](https://img.shields.io/github/v/release/blastbeng/triade-ai?display_name=tag&sort=semver)](https://github.com/blastbeng/triade-ai/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](#10-license)
+[![Sponsor](https://img.shields.io/badge/sponsor-blastbeng-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/blastbeng)
+
+> ## 📖 Documentation: <https://blastbeng.github.io/triade-ai/>
+>
+> The documentation site is the place to start: requirements, install on Windows and
+> Linux, the first-run walkthrough, the complete settings reference, the data folder
+> layout and a troubleshooting guide. Everything below is the summary.
+
 TriadeAI is a local-first desktop app (Electron + React + TypeScript) where two or three AI agents
 discuss your topic with each other until they reach a validated consensus, or you stop them. With a
 single personality it becomes a normal ChatGPT/OpenWebUI-style chat. Inference runs either on a
@@ -302,3 +313,15 @@ The release branch is therefore always an exact copy of `main`: `release.yml` re
 MIT for the code. The model has its own license — see the
 [junafinity/Ornith-1.5-9B-uncensored](https://huggingface.co/junafinity/Ornith-1.5-9B-uncensored)
 model card.
+
+## Sponsor this project
+
+TriadeAI is a spare-time project: no ads, no telemetry, no paid tier, and the whole
+stack runs on your own machine. If it earned a place in your workflow, a one-off tip
+pays for the time behind the next fix — GPU time for testing included.
+
+[![Donate with PayPal](https://img.shields.io/badge/PayPal-Donate-00457C?logo=paypal&logoColor=white)](https://www.paypal.com/donate/?hosted_button_id=W8JMMLVY3G62C)
+[![Sponsor on GitHub](https://img.shields.io/badge/GitHub-Sponsor-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/blastbeng)
+
+The same links are on the documentation site ([Sponsor this project](https://blastbeng.github.io/triade-ai/sponsor/))
+and in the repository **Sponsor** button.

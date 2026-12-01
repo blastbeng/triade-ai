@@ -10,3 +10,7 @@ node_modules/
 
 # chiavi e certificati generati localmente
 build/selfsign/
+
+# documentation site (mkdocs) — built output and local venv
+/site/
+/.venv-docs/

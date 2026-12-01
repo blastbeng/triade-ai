@@ -1,0 +1,137 @@
+# Documentation site for TriadeAI.
+# Built by .github/workflows/pages.yml and published to GitHub Pages.
+
+site_name: TriadeAI
+site_url: https://blastbeng.github.io/triade-ai/
+site_description: >-
+  TriadeAI is a local-first desktop app where up to three AI personalities
+  debate your topic until they reach a validated consensus - or hold a plain
+  assistant chat when you only need one.
+site_author: The TriadeAI contributors
+copyright: TriadeAI is free software released under the MIT license.
+
+repo_url: https://github.com/blastbeng/triade-ai
+repo_name: blastbeng/triade-ai
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: en
+  logo: assets/img/logo.svg
+  favicon: assets/img/favicon.png
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  font:
+    text: Roboto
+    code: Roboto Mono
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.tracking
+    - navigation.top
+    - navigation.indexes
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+
+nav:
+  - Home: index.md
+  - Start here:
+      - getting-started/index.md
+      - Requirements: getting-started/requirements.md
+      - Install on Linux: getting-started/install-linux.md
+      - Install on Windows: getting-started/install-windows.md
+      - First run: getting-started/first-run.md
+      - Build from source: getting-started/build-from-source.md
+  - User guide:
+      - guide/index.md
+      - Personalities: guide/personalities.md
+      - The debate engine: guide/debate.md
+      - Backends and models: guide/backends.md
+      - Models and downloads: guide/models.md
+      - Images, video and audio: guide/media.md
+      - Tools and web search: guide/tools.md
+      - Memory: guide/memory.md
+      - Chats and sessions: guide/chats.md
+      - Interface: guide/interface.md
+  - Configuration:
+      - configuration/index.md
+      - Settings reference: configuration/settings.md
+      - Data folder: configuration/data-folder.md
+      - GPU and VRAM: configuration/gpu.md
+      - Updates: configuration/updates.md
+  - Help:
+      - help/index.md
+      - Troubleshooting: help/troubleshooting.md
+      - FAQ: help/faq.md
+      - Get help: help/community.md
+  - Contributing: contributing.md
+  - Releases: https://github.com/blastbeng/triade-ai/releases
+  - Sponsor: sponsor.md
+
+plugins:
+  - search
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets:
+      base_path:
+        - .
+      check_paths: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/blastbeng/triade-ai
+      name: GitHub repository
+    - icon: fontawesome/brands/github-alt
+      link: https://github.com/sponsors/blastbeng
+      name: Sponsor on GitHub
+    - icon: fontawesome/brands/paypal
+      link: https://www.paypal.com/donate/?hosted_button_id=W8JMMLVY3G62C
+      name: Donate with PayPal
+
+validation:
+  links:
+    absolute_links: ignore
+    unrecognized_links: ignore
